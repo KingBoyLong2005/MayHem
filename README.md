@@ -1,32 +1,33 @@
-# 🕹️ Ascendria
+# 🕹️ MayHem
 
-A co-op node-based roguelike game with up to 4 players, built in Unity 6.
-Battle your way through floors full of random events, monsters, and bosses!
+A fast-paced single-player roguelike action game built in Unity 6.
+Fight through chaotic stages, grow stronger each run, and survive as long as possible!
 
 ---
 
 ## 📖 Overview
 
-**Ascendria** is a co-op roguelike game inspired by **DEEP ROCK GALATIC**.  
-Players progress through a **node-based map** spanning up to 20 floors, facing random events such as:
+**MayHem** is a co-op roguelike game inspired by **RISK OF RAIN**.  
+You fight through increasingly difficult stages filled with enemies, events, and bosses while collecting upgrades to scale your power.
 
-- 🧟 Monster fights  
-- 🛒 Shops  
-- 💀 Challenges  
-- 👑 Boss rooms  
-- ❓ Unknown events
+Each run is different — enemies get stronger over time, and your build evolves based on what you find.
 
 ---
 
 ## 🎮 Features
 
-- 🧭 Node-based map with procedurally generated paths
-- 🔄 20 floors per run (with looping + difficulty scaling)
-- 🎲 5 event types: Monster, Shop, Challenge, Boss, Unknown
-- 🧑‍🤝‍🧑 Co-op multiplayer (up to 4 players)
-- 🕹️ Keyboard + gamepad support
-- 🔄 Replayable with different paths every run
-- 🖥️ Built with Unity 6 for PC
+⚔️ Real-time combat against waves of enemies
+📈 Scaling difficulty over time (the longer you stay, the harder it gets)
+🎲 Randomized events:
+  🧟 Monster fights
+  🛒 Shops
+  💀 Challenges
+  👑 Boss fights
+  ❓ Unknown events
+🧩 Build your character with random upgrades each run
+🎮 Keyboard + gamepad support
+🔄 High replayability with different builds every playthrough
+🖥️ Built with Unity 6 for PC
 
 ---
 
